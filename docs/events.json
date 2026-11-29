@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 12:02",
+ "updated": "2026-11-29 10:49",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -13,17 +13,17 @@
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 44,
+   "count": 42,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 70,
+   "count": 71,
    "error": null
   },
   {
    "venue": "浜松商工会議所",
-   "count": 29,
+   "count": 28,
    "error": null
   }
  ],
@@ -57,33 +57,6 @@
   },
   {
    "venue": "パシフィコ横浜",
-   "title": "THE ALFEE Autumn Celebration 2026 Moonlight Rhapsody Ⅱ",
-   "start": "2026-11-27",
-   "end": "2026-11-28",
-   "url": "https://www.kyodoyokohama.com/schedule/index.php?mode=show&seq=2092",
-   "category": "イベント・コンサート",
-   "wd": "金"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "X TAKEOVER Japan 2026 前夜祭",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "url": "https://tocj.jp/x-takeover-japan/",
-   "category": "イベント・コンサート",
-   "wd": "土"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "YOKOHAMA Star Light Festival 2026",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "url": "https://star-fes.com/",
-   "category": "イベント・コンサート",
-   "wd": "土"
-  },
-  {
-   "venue": "パシフィコ横浜",
    "title": "第12回ふるさとチョイス大感謝祭",
    "start": "2026-11-28",
    "end": "2026-11-29",
@@ -98,15 +71,6 @@
    "end": "2026-11-29",
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261128_0529",
    "category": "一般",
-   "wd": "土"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "第5回ドローンサミット 静岡県ブース共同出展 ～参加企業募集～",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2177",
-   "category": "その他",
    "wd": "土"
   },
   {
@@ -2037,6 +2001,24 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270129_0825",
    "category": "一般",
    "wd": "金"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "ユニコーン 2026-2027ツアー「こえてたあ」",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "url": "https://www.unicorn.jp/",
+   "category": "イベント・コンサート",
+   "wd": "土"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "三代⽬ J SOUL BROTHERS ⼭下健⼆郎のZERO BASE presents 超★⼭フェス2027 〜HYPER EAST〜",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270130_1020",
+   "category": "一般",
+   "wd": "土"
   }
  ]
 }
