@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 10:49",
+ "updated": "2026-11-30 11:23",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -13,17 +13,17 @@
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 42,
+   "count": 36,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 71,
+   "count": 69,
    "error": null
   },
   {
    "venue": "浜松商工会議所",
-   "count": 28,
+   "count": 32,
    "error": null
   }
  ],
@@ -45,96 +45,6 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261126_1030",
    "category": "一般",
    "wd": "木"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "東レ100周年企画展 WONDER!?展",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261126_1116",
-   "category": "一般&関係者",
-   "wd": "木"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "第12回ふるさとチョイス大感謝祭",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "url": "https://daikanshasai.furusato-tax.jp/",
-   "category": "展示会・見本市",
-   "wd": "土"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "薬師丸ひろ子 Concert Tour 2026 〜明日が来る〜",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261128_0529",
-   "category": "一般",
-   "wd": "土"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "2026年度コンクリート技士・コンクリート主任技士試験",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.jci-net.or.jp/",
-   "category": "大会・式典・その他",
-   "wd": "日"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "Gero Live Tour 2026「ECHOES」",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://gero-music.net/tour2026/",
-   "category": "イベント・コンサート",
-   "wd": "日"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "TOCJ X TAKEOVER Japan 2026",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://tocj.jp/x-takeover-japan/",
-   "category": "イベント・コンサート",
-   "wd": "日"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "マイナビ転職フェア横浜",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://tenshoku.mynavi.jp/event/kanagawa/20261129A/",
-   "category": "イベント・コンサート",
-   "wd": "日"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "第20回西区ハマのウォーキングフェスティバル",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.city.yokohama.lg.jp/nishi/event-bosyu/sports/walkingfestival.html",
-   "category": "イベント・コンサート",
-   "wd": "日"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "NOA DANCE IMPACT 2026",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261129_0908",
-   "category": "一般",
-   "wd": "日"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "第17回国際抗老化再生医療学会学術大会",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261129_1014",
-   "category": "一般&関係者",
-   "wd": "日"
   },
   {
    "venue": "東京国際フォーラム",
@@ -621,6 +531,15 @@
    "end": "2026-12-09",
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2214",
    "category": "交流会",
+   "wd": "水"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "ホームページ作成「ウェブサポ」セミナー～AI時代に差をつけるホームページをプロと作りませんか?～",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2236",
+   "category": "セミナー",
    "wd": "水"
   },
   {
@@ -1725,6 +1644,24 @@
    "wd": "水"
   },
   {
+   "venue": "浜松商工会議所",
+   "title": "ホームページ作成「ウェブサポ」セミナー～AI時代に差をつけるホームページをプロと作りませんか?～",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2248",
+   "category": "セミナー",
+   "wd": "水"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "ターミネーター2 シネマコンサート",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270121_1127",
+   "category": "一般",
+   "wd": "木"
+  },
+  {
    "venue": "幕張メッセ",
    "title": "冬スポ‼WINTER SPORTS FESTA season26",
    "start": "2027-01-22",
@@ -2019,6 +1956,33 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270130_1020",
    "category": "一般",
    "wd": "土"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "島津亜矢 40周年リサイタル ～ありがとうSpecial～ Final",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270131_0723",
+   "category": "一般",
+   "wd": "日"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "【受付中】ワガシャ de DOMO お見積り・ご相談申込ページ",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2043",
+   "category": "その他",
+   "wd": "日"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "浜松商工会議所会員限定特典「Timee（タイミー）」説明お申込みページ",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2208",
+   "category": "その他",
+   "wd": "日"
   }
  ]
 }
