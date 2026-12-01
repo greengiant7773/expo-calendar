@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 11:23",
+ "updated": "2026-12-01 18:41",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -38,42 +38,6 @@
    "wd": "金"
   },
   {
-   "venue": "東京国際フォーラム",
-   "title": "ARTE TOKYO／エキソニモ 《Kiss, or Dual Monitors 2026》",
-   "start": "2026-11-26",
-   "end": "2026-12-03",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261126_1030",
-   "category": "一般",
-   "wd": "木"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "舟木一夫コンサート2026 ツアーファイナル",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261130_0902",
-   "category": "一般",
-   "wd": "月"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "【受付中】ワガシャ de DOMO お見積り・ご相談申込ページ",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2043",
-   "category": "その他",
-   "wd": "月"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "浜松商工会議所会員限定特典「Timee（タイミー）」説明お申込みページ",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2208",
-   "category": "その他",
-   "wd": "月"
-  },
-  {
    "venue": "パシフィコ横浜",
    "title": "第49回日本分子生物学会年会・第99回日本生化学会大会 合同大会（BMB2026）",
    "start": "2026-12-01",
@@ -89,6 +53,15 @@
    "end": "2026-12-05",
    "url": "https://www.m-messe.co.jp/event/detail/8921",
    "category": "展示会・見本市",
+   "wd": "火"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "ARTE TOKYO／エキソニモ 《Kiss, or Dual Monitors 2026》",
+   "start": "2026-12-01",
+   "end": "2026-12-03",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261126_1030",
+   "category": "一般",
    "wd": "火"
   },
   {
@@ -344,6 +317,15 @@
    "start": "2026-12-05",
    "end": "2026-12-05",
    "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
+   "wd": "土"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "YOON SAN-HA Winter Special Live 2026 in TOKYO「冬、君と――」",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261205_1029",
+   "category": "一般",
    "wd": "土"
   },
   {
@@ -719,6 +701,15 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261215_1002",
    "category": "一般&関係者",
    "wd": "火"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "文具女子博2026",
+   "start": "2026-12-16",
+   "end": "2026-12-20",
+   "url": "https://bungujoshi.com/",
+   "category": "物販・展示即売会",
+   "wd": "水"
   },
   {
    "venue": "東京ビッグサイト",
@@ -1178,6 +1169,15 @@
   },
   {
    "venue": "パシフィコ横浜",
+   "title": "With the fans 2026 ~僕らのエスケープ~",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "url": "https://spn.ken-on.com/page/withthefans2026",
+   "category": "イベント・コンサート",
+   "wd": "土"
+  },
+  {
+   "venue": "パシフィコ横浜",
    "title": "iKON FOUREVER TOUR IN JAPAN [ENCORE]",
    "start": "2026-12-26",
    "end": "2026-12-27",
@@ -1447,6 +1447,15 @@
    "wd": "日"
   },
   {
+   "venue": "パシフィコ横浜",
+   "title": "THE IDOLM@STER CINDERELLAGIRLS 15th ANNVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～",
+   "start": "2027-01-11",
+   "end": "2027-01-12",
+   "url": "https://idolmaster-official.jp/live_event/cg_15th_orchestra/",
+   "category": "イベント・コンサート",
+   "wd": "月"
+  },
+  {
    "venue": "幕張メッセ",
    "title": "Devil ANTHEM. 12th Anniversary TOUR 2026 FINAL ONE MAN LIVE \"Winter Mirage of Sonic\"",
    "start": "2027-01-11",
@@ -1599,6 +1608,15 @@
    "wd": "月"
   },
   {
+   "venue": "浜松商工会議所",
+   "title": "2026年度 浜松ネクストリーダー経営塾",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2247",
+   "category": "セミナー",
+   "wd": "月"
+  },
+  {
    "venue": "幕張メッセ",
    "title": "令和8年度クリーニング師試験",
    "start": "2027-01-19",
@@ -1659,6 +1677,15 @@
    "end": "2027-01-21",
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270121_1127",
    "category": "一般",
+   "wd": "木"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "DOMO求人特別企画(会員限定)",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/1973",
+   "category": "その他",
    "wd": "木"
   },
   {
