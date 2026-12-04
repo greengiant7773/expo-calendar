@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 05:50",
+ "updated": "2026-12-04 19:29",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -13,17 +13,17 @@
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 37,
+   "count": 38,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 68,
+   "count": 67,
    "error": null
   },
   {
    "venue": "浜松商工会議所",
-   "count": 31,
+   "count": 32,
    "error": null
   }
  ],
@@ -53,15 +53,6 @@
    "end": "2026-12-05",
    "url": "https://www.m-messe.co.jp/event/detail/8921",
    "category": "展示会・見本市",
-   "wd": "火"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "ARTE TOKYO／エキソニモ 《Kiss, or Dual Monitors 2026》",
-   "start": "2026-12-01",
-   "end": "2026-12-03",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261126_1030",
-   "category": "一般",
    "wd": "火"
   },
   {
@@ -184,15 +175,6 @@
    "end": "2026-12-04",
    "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
    "wd": "水"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "indigo la End ONEMAN TOUR 2026 「紫にて」",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261203_0202",
-   "category": "一般",
-   "wd": "木"
   },
   {
    "venue": "幕張メッセ",
@@ -2001,6 +1983,33 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2104",
    "category": "講演会・セミナー",
    "wd": "水"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "聖マリアンナ医科大学 一般選抜（前期）2027",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "url": "https://www.pacifico.co.jp/eventInfo",
+   "category": "大会・式典・その他",
+   "wd": "木"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "ライフ・ワーク・バランスEXPO東京2027",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270204_1116",
+   "category": "一般",
+   "wd": "木"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "賃金改定に役立つ最新データが分かる！静岡県中小企業の賃金実態解説セミナー",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2255",
+   "category": "セミナー",
+   "wd": "木"
   }
  ]
 }
