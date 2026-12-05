@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-04 19:29",
+ "updated": "2026-12-05 11:45",
  "status": [
   {
    "venue": "東京ビッグサイト",
-   "count": 51,
+   "count": 37,
    "error": null
   },
   {
    "venue": "幕張メッセ",
-   "count": 38,
+   "count": 41,
    "error": null
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 38,
+   "count": 36,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 67,
+   "count": 66,
    "error": null
   },
   {
@@ -38,15 +38,6 @@
    "wd": "金"
   },
   {
-   "venue": "パシフィコ横浜",
-   "title": "第49回日本分子生物学会年会・第99回日本生化学会大会 合同大会（BMB2026）",
-   "start": "2026-12-01",
-   "end": "2026-12-04",
-   "url": "https://www.aeplan.co.jp/bmb2026/index.html",
-   "category": "学会・会議",
-   "wd": "火"
-  },
-  {
    "venue": "幕張メッセ",
    "title": "IPF Japan 2026 国際プラスチックフェア",
    "start": "2026-12-01",
@@ -56,142 +47,12 @@
    "wd": "火"
   },
   {
-   "venue": "パシフィコ横浜",
-   "title": "第48回国際画像機器展2026 / The 48th INTERNATIONAL TECHNICAL EXHIBITION ON IMAGE TECHNOLOGY AND EQUIPMENT 2026",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.adcom-media.co.jp/ite/",
-   "category": "展示会・見本市",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "BEYOND SDGs エコプロ 2026 東 ・7 商談/一般 エコプロ主催者事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "COMNEXT 第4回［次世代］通信技術＆ソリューション展 西3・4 商談 COMNEXT 事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "第11回 JAPAN BUILD TOKYO －建築・土木・不動産の先端技 西1・2、南 商談 JAPAN BUILD 主催者事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "第11回 スマートビルディング EXPO [東京] 西1・2、南 商談 JAPAN BUILD 主催者事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "第11回 建材・設備 EXPO [東京] 西1・2、南 商談 JAPAN BUILD 主催者事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "第1回 ホスピタリティテックEXPO 有明GYM- 商談 ホスピタリティテックEXPO 事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "第1回 マンション経営・管理支援 EXPO [東京] 西1・2、南 商談 JAPAN BUILD 主催者事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "第1回 リモートオペレーションEXPO ―遠隔操作・監視・作業サ 西4 商談 展示会 事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "第2回 住宅DX展 [東京] 西1・2、南 商談 JAPAN BUILD 主催者事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "第2回 建設現場イノベーション展 [東京] 西1・2、南 商談 JAPAN BUILD 主催者事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "第4回 建物の脱炭素 EXPO [東京] -GX BUILD- 西1・2、南 商談 JAPAN BUILD 主催者事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "第6回 建設DX展 [東京] 西1・2、南 商談 JAPAN BUILD 主催者事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "第7回 不動産テックEXPO [東京] 西1・2、南 商談 JAPAN BUILD 主催者事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "第9回 建物リニューアルEXPO [東京] 西1・2、南 商談 JAPAN BUILD 主催者事務局",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
    "venue": "幕張メッセ",
    "title": "家具メッセバザールin幕張メッセ",
    "start": "2026-12-04",
    "end": "2026-12-06",
    "url": "https://www.m-messe.co.jp/event/detail/8961",
    "category": "イベント",
-   "wd": "金"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "CROSSOVER JAPAN 2026 supported by BLUE NOTE TOKYO",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261204_1126",
-   "category": "一般",
    "wd": "金"
   },
   {
@@ -2010,6 +1871,33 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2255",
    "category": "セミナー",
    "wd": "木"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "2027we are JIKEI COM 若きクリエーター展",
+   "start": "2027-02-05",
+   "end": "2027-02-06",
+   "url": "https://www.m-messe.co.jp/event/detail/8971",
+   "category": "展示会・見本市",
+   "wd": "金"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "Japan CampingCar Show 2027",
+   "start": "2027-02-05",
+   "end": "2027-02-08",
+   "url": "https://www.m-messe.co.jp/event/detail/8982",
+   "category": "イベント",
+   "wd": "金"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "感動職業体験フェスタ2027",
+   "start": "2027-02-05",
+   "end": "2027-02-06",
+   "url": "https://www.m-messe.co.jp/event/detail/8972",
+   "category": "イベント",
+   "wd": "金"
   }
  ]
 }
