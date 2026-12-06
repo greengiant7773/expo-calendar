@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05 11:45",
+ "updated": "2026-12-06 11:00",
  "status": [
   {
    "venue": "東京ビッグサイト",
-   "count": 37,
+   "count": 36,
    "error": null
   },
   {
@@ -13,7 +13,7 @@
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 36,
+   "count": 32,
    "error": null
   },
   {
@@ -39,15 +39,6 @@
   },
   {
    "venue": "幕張メッセ",
-   "title": "IPF Japan 2026 国際プラスチックフェア",
-   "start": "2026-12-01",
-   "end": "2026-12-05",
-   "url": "https://www.m-messe.co.jp/event/detail/8921",
-   "category": "展示会・見本市",
-   "wd": "火"
-  },
-  {
-   "venue": "幕張メッセ",
    "title": "家具メッセバザールin幕張メッセ",
    "start": "2026-12-04",
    "end": "2026-12-06",
@@ -57,64 +48,11 @@
   },
   {
    "venue": "パシフィコ横浜",
-   "title": "ANIMEK",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://animek.jp/",
-   "category": "イベント・コンサート",
-   "wd": "土"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "プリティシリーズ Crossing Live 2026",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://aipri.jp/anime/live-event/post-2/",
-   "category": "イベント・コンサート",
-   "wd": "土"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "夢ワカメ・ワークショップ",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://umibeken.jp/2026/09/15/2026%E5%B9%B4%E5%BA%A6%E5%A4%A2%E3%83%AF%E3%82%AB%E3%83%A1%E3%83%BB%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%8F%82%E5%8A%A0%E8%80%85%E5%8B%9F%E9%9B%86/",
-   "category": "イベント・コンサート",
-   "wd": "土"
-  },
-  {
-   "venue": "パシフィコ横浜",
    "title": "第12回一般社団法人日本臨床歯科CADCAM学会学術大会",
    "start": "2026-12-05",
    "end": "2026-12-06",
    "url": "https://www.jscad.org/",
    "category": "学会・会議",
-   "wd": "土"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "第22回日本乳癌学会関東地方会 / The 22nd Annual Meeting of the Japanese Breast Cancer Society KANTO Branch",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.pacifico.co.jp/eventInfo",
-   "category": "学会・会議",
-   "wd": "土"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "I・Doll VOL.78 西1・2 一般 I・Doll実行委員会",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "土"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "YOON SAN-HA Winter Special Live 2026 in TOKYO「冬、君と――」",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261205_1029",
-   "category": "一般",
    "wd": "土"
   },
   {
@@ -1898,6 +1836,24 @@
    "url": "https://www.m-messe.co.jp/event/detail/8972",
    "category": "イベント",
    "wd": "金"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "ナース専科 就職 合同就職説明会 2028",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://www.m-messe.co.jp/event/detail/8966",
+   "category": "イベント",
+   "wd": "土"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "離婚伝説 HALL TOUR 2026-2027「ファーストキス」",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270206_0709",
+   "category": "一般",
+   "wd": "土"
   }
  ]
 }
