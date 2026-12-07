@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 11:00",
+ "updated": "2026-12-07 11:13",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -8,22 +8,22 @@
   },
   {
    "venue": "幕張メッセ",
-   "count": 41,
+   "count": 40,
    "error": null
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 32,
+   "count": 29,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 66,
+   "count": 65,
    "error": null
   },
   {
    "venue": "浜松商工会議所",
-   "count": 32,
+   "count": 33,
    "error": null
   }
  ],
@@ -36,87 +36,6 @@
    "url": "https://www.m-messe.co.jp/event/detail/8956",
    "category": "イベント",
    "wd": "金"
-  },
-  {
-   "venue": "幕張メッセ",
-   "title": "家具メッセバザールin幕張メッセ",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "url": "https://www.m-messe.co.jp/event/detail/8961",
-   "category": "イベント",
-   "wd": "金"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "第12回一般社団法人日本臨床歯科CADCAM学会学術大会",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "url": "https://www.jscad.org/",
-   "category": "学会・会議",
-   "wd": "土"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "ヒューマンライツ・フェスタ東京2026",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261205_0924",
-   "category": "一般",
-   "wd": "土"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "第66回全国矯正展（全国刑務所作業製品展示即売会）",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261205Fr-H202612004",
-   "category": "一般",
-   "wd": "土"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "[2026 JANG KEUN SUK Fantastic Night Live]",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "url": "https://www.jang-keunsuk.jp/",
-   "category": "イベント・コンサート",
-   "wd": "日"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "第34回 ヨコハマ ホット ロッド・カスタム ショー2026",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "url": "https://yokohamahotrodcustomshow.com/",
-   "category": "展示会・見本市",
-   "wd": "日"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "第6回ナイモルビギナーズカップ inみなとみらい",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "url": "https://naimolbig6.peatix.com/view",
-   "category": "イベント・コンサート",
-   "wd": "日"
-  },
-  {
-   "venue": "幕張メッセ",
-   "title": "第53回千葉県透析研究会",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "url": "https://www.m-messe.co.jp/event/detail/8924",
-   "category": "学会・会議",
-   "wd": "日"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "～Duo 20th Anniversary～ 上原ひろみ × 熊谷和徳 JAPAN TOUR 2026",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261206_0611",
-   "category": "一般",
-   "wd": "日"
   },
   {
    "venue": "東京国際フォーラム",
@@ -1362,6 +1281,15 @@
    "wd": "月"
   },
   {
+   "venue": "浜松商工会議所",
+   "title": "～現場の医療従事者より製品開発のヒントを得る～ 医療・介護現場との情報交換会",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2272",
+   "category": "講演会・セミナー・交流会",
+   "wd": "月"
+  },
+  {
    "venue": "幕張メッセ",
    "title": "令和8年度クリーニング師試験",
    "start": "2027-01-19",
@@ -1440,6 +1368,15 @@
    "end": "2027-01-24",
    "url": "https://www.m-messe.co.jp/event/detail/8947",
    "category": "即売会",
+   "wd": "金"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "家具メッセバザールin幕張メッセ",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "url": "https://www.m-messe.co.jp/event/detail/8962",
+   "category": "イベント",
    "wd": "金"
   },
   {
@@ -1854,6 +1791,33 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270206_0709",
    "category": "一般",
    "wd": "土"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "恩師小谷喜美先生五十七回忌法要",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.pacifico.co.jp/eventInfo",
+   "category": "大会・式典・その他",
+   "wd": "日"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "大江戸骨董市",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270207_1127",
+   "category": "一般",
+   "wd": "日"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "宝塚歌劇 星組公演 『大奥』",
+   "start": "2027-02-07",
+   "end": "2027-02-19",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270207_0929",
+   "category": "一般",
+   "wd": "日"
   }
  ]
 }
