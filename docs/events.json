@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 11:13",
+ "updated": "2026-12-08 15:57",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -8,17 +8,17 @@
   },
   {
    "venue": "幕張メッセ",
-   "count": 40,
+   "count": 41,
    "error": null
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 29,
+   "count": 33,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 65,
+   "count": 64,
    "error": null
   },
   {
@@ -39,29 +39,11 @@
   },
   {
    "venue": "東京国際フォーラム",
-   "title": "さらば！悪役会議室",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261207_1109",
-   "category": "一般",
-   "wd": "月"
-  },
-  {
-   "venue": "東京国際フォーラム",
    "title": "フラウンホーファーシンポジウム in 東京",
    "start": "2026-12-07",
    "end": "2026-12-08",
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261207_1014",
    "category": "一般",
-   "wd": "月"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "全5回シリーズ 2026年度 はままつメディカル塾（医療機器・薬機法関連セミナー）",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2210",
-   "category": "セミナー",
    "wd": "月"
   },
   {
@@ -1102,6 +1084,15 @@
    "wd": "日"
   },
   {
+   "venue": "幕張メッセ",
+   "title": "新春ユニアリパーティー2027 in幕張",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.m-messe.co.jp/event/detail/9009",
+   "category": "イベント",
+   "wd": "日"
+  },
+  {
    "venue": "浜松商工会議所",
    "title": "【通年受付中】優良従業員表彰ご案内＆推薦お申込みページ(現在1月10日交付分受付中 ※12月25日申込締切)",
    "start": "2027-01-10",
@@ -1452,6 +1443,15 @@
    "wd": "日"
   },
   {
+   "venue": "パシフィコ横浜",
+   "title": "第2回バックオフィスDXPO横浜’27",
+   "start": "2027-01-26",
+   "end": "2027-01-27",
+   "url": "https://dxpo.jp/real/box/yokohama/",
+   "category": "展示会・見本市",
+   "wd": "火"
+  },
+  {
    "venue": "東京国際フォーラム",
    "title": "日曜劇場『VIVANT』オーケストラコンサート",
    "start": "2027-01-26",
@@ -1629,6 +1629,33 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2270",
    "category": "交流会",
    "wd": "水"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "第1回EC・通販DXPO横浜’27",
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "url": "https://dxpo.jp/real/fox/yokohama/store/",
+   "category": "展示会・見本市",
+   "wd": "木"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "第2回IT・情シスDXPO横浜’27",
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "url": "https://dxpo.jp/real/fox/yokohama/system/",
+   "category": "展示会・見本市",
+   "wd": "木"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "第2回営業・マーケDXPO横浜’27",
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "url": "https://dxpo.jp/real/fox/yokohama/sales/",
+   "category": "展示会・見本市",
+   "wd": "木"
   },
   {
    "venue": "浜松商工会議所",
@@ -1818,6 +1845,15 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270207_0929",
    "category": "一般",
    "wd": "日"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "【セミナー＆展示会】DX推進特別委員会主催 『情報を守る』企業セキュリティ対策最前線！！",
+   "start": "2027-02-08",
+   "end": "2027-02-08",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2257",
+   "category": "セミナー・その他",
+   "wd": "月"
   }
  ]
 }
