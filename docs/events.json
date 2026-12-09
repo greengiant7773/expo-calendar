@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 15:57",
+ "updated": "2026-12-09 14:17",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -8,17 +8,17 @@
   },
   {
    "venue": "幕張メッセ",
-   "count": 41,
+   "count": 42,
    "error": null
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 33,
+   "count": 35,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 64,
+   "count": 62,
    "error": null
   },
   {
@@ -38,38 +38,11 @@
    "wd": "金"
   },
   {
-   "venue": "東京国際フォーラム",
-   "title": "フラウンホーファーシンポジウム in 東京",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261207_1014",
-   "category": "一般",
-   "wd": "月"
-  },
-  {
    "venue": "東京ビッグサイト",
    "title": "2026“よい仕事おこし”フェア 南3・4 商談/一般 「“よい仕事おこし”フェア実行委",
    "start": "2026-12-08",
    "end": "2026-12-09",
    "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "火"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "EXILE TAKAHIRO BIRTHDAY & CHRISTMAS LIVE 2026 \"Knit\"",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261208_0928",
-   "category": "一般",
-   "wd": "火"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "もう『人手不足』で悩まない！「採用担当者育成塾」（全7回）",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2164",
-   "category": "セミナー・交流会",
    "wd": "火"
   },
   {
@@ -1075,6 +1048,15 @@
    "wd": "土"
   },
   {
+   "venue": "パシフィコ横浜",
+   "title": "K.at Walk 2027 in Japan",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://katwalk.jp/",
+   "category": "イベント・コンサート",
+   "wd": "日"
+  },
+  {
    "venue": "幕張メッセ",
    "title": "『アークナイツ:エンドフィールド』1st Anniversary Festival",
    "start": "2027-01-10",
@@ -1685,6 +1667,15 @@
    "wd": "土"
   },
   {
+   "venue": "パシフィコ横浜",
+   "title": "通信制高校合同説明会「新しい学校選びフェア2027」横浜会場",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://new-schoooool.jp/fair/yokohama/",
+   "category": "大会・式典・その他",
+   "wd": "土"
+  },
+  {
    "venue": "東京国際フォーラム",
    "title": "三代⽬ J SOUL BROTHERS ⼭下健⼆郎のZERO BASE presents 超★⼭フェス2027 〜HYPER EAST〜",
    "start": "2027-01-30",
@@ -1721,12 +1712,30 @@
    "wd": "日"
   },
   {
+   "venue": "幕張メッセ",
+   "title": "マイナビ 就活直前フェア 幕張会場",
+   "start": "2027-02-01",
+   "end": "2027-02-01",
+   "url": "https://www.m-messe.co.jp/event/detail/9007",
+   "category": "イベント",
+   "wd": "月"
+  },
+  {
    "venue": "東京国際フォーラム",
    "title": "第18回保安電子通信技術セミナー・展示会2027",
    "start": "2027-02-02",
    "end": "2027-02-02",
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270202Fr-H202702013",
    "category": "一般&関係者",
+   "wd": "火"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "第32回 モノづくり経営塾(講演会・交流会) 入社10年で売上高5倍の5億円、さらに50億円へ ～ネジ屋の3代目が挑んだ成長への経営戦略～",
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2271",
+   "category": "講演会・交流会",
    "wd": "火"
   },
   {
