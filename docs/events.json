@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09 14:17",
+ "updated": "2026-12-10 18:10",
  "status": [
   {
    "venue": "東京ビッグサイト",
-   "count": 36,
+   "count": 35,
    "error": null
   },
   {
@@ -18,12 +18,12 @@
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 62,
+   "count": 61,
    "error": null
   },
   {
    "venue": "浜松商工会議所",
-   "count": 33,
+   "count": 30,
    "error": null
   }
  ],
@@ -39,36 +39,10 @@
   },
   {
    "venue": "東京ビッグサイト",
-   "title": "2026“よい仕事おこし”フェア 南3・4 商談/一般 「“よい仕事おこし”フェア実行委",
-   "start": "2026-12-08",
-   "end": "2026-12-09",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "火"
-  },
-  {
-   "venue": "東京ビッグサイト",
    "title": "(金 Wellness Tokyo 2026 有明GYM- 商談 Wellness Tokyo事務局",
    "start": "2026-12-09",
    "end": "2026-12-11",
    "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "U&pia 4th ワンマンライブ-Garden of Eden-",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261209_0501",
-   "category": "一般",
-   "wd": "水"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "日本における電化、ヒートポンプ普及の課題と可能性： COP31と世界の電化政策を踏まえて",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261209_1117",
-   "category": "一般",
    "wd": "水"
   },
   {
@@ -78,51 +52,6 @@
    "end": "2026-12-10",
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261209_0915",
    "category": "関係者",
-   "wd": "水"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "警視庁音楽隊 グランドコンサート2026",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261209Fr-H202612027",
-   "category": "一般",
-   "wd": "水"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "【2026年度ビジネススクール】中堅社員研修",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2238",
-   "category": "講演会・セミナー",
-   "wd": "水"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "【2026年度ビジネススクール】年間講座一覧はこちら",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2104",
-   "category": "講演会・セミナー",
-   "wd": "水"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "【満員御礼】浜松地域企業と大学など就職支援担当者との情報交換会",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2214",
-   "category": "交流会",
-   "wd": "水"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "ホームページ作成「ウェブサポ」セミナー～AI時代に差をつけるホームページをプロと作りませんか?～",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2236",
-   "category": "セミナー",
    "wd": "水"
   },
   {
@@ -1121,6 +1050,15 @@
   },
   {
    "venue": "東京国際フォーラム",
+   "title": "SOLOPRENEUR SUMMIT 2027",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270111_1208",
+   "category": "一般",
+   "wd": "月"
+  },
+  {
+   "venue": "東京国際フォーラム",
    "title": "The Godfather LIVE｜ゴッドファーザー シネマ・コンサート",
    "start": "2027-01-11",
    "end": "2027-01-11",
@@ -1731,15 +1669,6 @@
   },
   {
    "venue": "浜松商工会議所",
-   "title": "第32回 モノづくり経営塾(講演会・交流会) 入社10年で売上高5倍の5億円、さらに50億円へ ～ネジ屋の3代目が挑んだ成長への経営戦略～",
-   "start": "2027-02-02",
-   "end": "2027-02-02",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2271",
-   "category": "講演会・交流会",
-   "wd": "火"
-  },
-  {
-   "venue": "浜松商工会議所",
    "title": "【2026年度ビジネススクール】基礎からわかる資金繰り講座",
    "start": "2027-02-03",
    "end": "2027-02-03",
@@ -1863,6 +1792,33 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2257",
    "category": "セミナー・その他",
    "wd": "月"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "爆笑問題カーボーイ30周年ライブ～虫ケラの集い",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270210_1109",
+   "category": "一般",
+   "wd": "水"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "2026年度 浜松ネクストリーダー経営塾",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2247",
+   "category": "セミナー",
+   "wd": "水"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "ホームページ作成「ウェブサポ」セミナー～AI時代に差をつけるホームページをプロと作りませんか?～",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2275",
+   "category": "セミナー",
+   "wd": "水"
   }
  ]
 }
