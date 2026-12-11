@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 18:10",
+ "updated": "2026-12-11 19:45",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -8,7 +8,7 @@
   },
   {
    "venue": "幕張メッセ",
-   "count": 42,
+   "count": 45,
    "error": null
   },
   {
@@ -18,12 +18,12 @@
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 61,
+   "count": 62,
    "error": null
   },
   {
    "venue": "浜松商工会議所",
-   "count": 30,
+   "count": 29,
    "error": null
   }
  ],
@@ -46,15 +46,6 @@
    "wd": "水"
   },
   {
-   "venue": "東京国際フォーラム",
-   "title": "製造業・建設業向け展示会 イプロスAI-産業World 2026",
-   "start": "2026-12-09",
-   "end": "2026-12-10",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261209_0915",
-   "category": "関係者",
-   "wd": "水"
-  },
-  {
    "venue": "パシフィコ横浜",
    "title": "The World Scholar's Cup 2026 Tokyo-Yokohama Mini Global Round",
    "start": "2026-12-10",
@@ -70,42 +61,6 @@
    "end": "2026-12-11",
    "url": "https://www.srobo.jp/",
    "category": "展示会・見本市",
-   "wd": "木"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "BEYOND OH! FORUM 未来野球会議",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261210_1030",
-   "category": "一般&関係者",
-   "wd": "木"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "FKJ: Tyber Tour",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261210_0825",
-   "category": "一般",
-   "wd": "木"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "”満員御礼” 情報文化部会講演会 ノーコードと生成AIで実現する次世代社内DX",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2240",
-   "category": "講演会",
-   "wd": "木"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "学内就活イベント『浜松（グルメ・アソビ・シゴト）ダーツの旅』in 静岡大学静岡キャンパス",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2237",
-   "category": "交流会",
    "wd": "木"
   },
   {
@@ -151,6 +106,15 @@
    "end": "2026-12-13",
    "url": "https://www.m-messe.co.jp/event/detail/8922",
    "category": "その他",
+   "wd": "土"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "第36回日本リウマチ学会関東支部学術集会",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "url": "https://www.m-messe.co.jp/event/detail/8945",
+   "category": "学会・会議",
    "wd": "土"
   },
   {
@@ -1669,6 +1633,15 @@
   },
   {
    "venue": "浜松商工会議所",
+   "title": "第32回 モノづくり経営塾(講演会・交流会) 入社10年で売上高5倍の5億円、さらに50億円へ ～ネジ屋の3代目が挑んだ成長への経営戦略～",
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2271",
+   "category": "講演会・交流会",
+   "wd": "火"
+  },
+  {
+   "venue": "浜松商工会議所",
    "title": "【2026年度ビジネススクール】基礎からわかる資金繰り講座",
    "start": "2027-02-03",
    "end": "2027-02-03",
@@ -1795,6 +1768,15 @@
   },
   {
    "venue": "東京国際フォーラム",
+   "title": "食品・農業就活サミット bｙ農業ジョブ",
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270209_1106",
+   "category": "一般",
+   "wd": "火"
+  },
+  {
+   "venue": "東京国際フォーラム",
    "title": "爆笑問題カーボーイ30周年ライブ～虫ケラの集い",
    "start": "2027-02-10",
    "end": "2027-02-10",
@@ -1819,6 +1801,51 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2275",
    "category": "セミナー",
    "wd": "水"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "ちば企業発見フェア2027",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.m-messe.co.jp/event/detail/8975",
+   "category": "イベント",
+   "wd": "木"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "ブクロック!フェスティバル2027幕張",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.m-messe.co.jp/event/detail/8973",
+   "category": "音楽イベント",
+   "wd": "木"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "TBSラジオ75周年 大感謝祭 ザ・ファイナル！ ～打ち上げ会場はこちらです～ produced by アフター6ジャンクション2",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270211_1109",
+   "category": "一般",
+   "wd": "木"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "ショップチャンネル EXPO in TOKYO",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270211Fr-H202702058",
+   "category": "一般",
+   "wd": "木"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "第４回 イオンSATOYAMAフォーラム 「将来世代にとってのSATOYAMAの価値とは？」",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270211_1112",
+   "category": "一般",
+   "wd": "木"
   }
  ]
 }
