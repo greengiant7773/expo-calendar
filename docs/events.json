@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11 19:45",
+ "updated": "2026-12-12 19:52",
  "status": [
   {
    "venue": "東京ビッグサイト",
-   "count": 35,
+   "count": 34,
    "error": null
   },
   {
@@ -13,7 +13,7 @@
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 35,
+   "count": 36,
    "error": null
   },
   {
@@ -38,14 +38,6 @@
    "wd": "金"
   },
   {
-   "venue": "東京ビッグサイト",
-   "title": "(金 Wellness Tokyo 2026 有明GYM- 商談 Wellness Tokyo事務局",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
    "venue": "パシフィコ横浜",
    "title": "The World Scholar's Cup 2026 Tokyo-Yokohama Mini Global Round",
    "start": "2026-12-10",
@@ -55,30 +47,12 @@
    "wd": "木"
   },
   {
-   "venue": "パシフィコ横浜",
-   "title": "横浜ロボットワールド2026（4展総称）サービスロボット展／産業用ロボット展／次世代モビリティ展／宇宙開発ビジネス展",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "url": "https://www.srobo.jp/",
-   "category": "展示会・見本市",
-   "wd": "木"
-  },
-  {
    "venue": "幕張メッセ",
    "title": "東京コミコン2026",
    "start": "2026-12-11",
    "end": "2026-12-13",
    "url": "https://www.m-messe.co.jp/event/detail/8923",
    "category": "イベント",
-   "wd": "金"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "Char 50th Anniversary 伝説の響演 Char × ゴダイゴ × Tribute to スペクトラム Special Guest︓ラリー・カールトン Opening Act︓Mateus Asato",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261211_1110",
-   "category": "一般",
    "wd": "金"
   },
   {
@@ -1085,6 +1059,15 @@
   },
   {
    "venue": "パシフィコ横浜",
+   "title": "T2S－Takahashi 2days Seminar－",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "url": "https://www.awareness.co.jp/t2s-202701/index.html",
+   "category": "イベント・コンサート",
+   "wd": "土"
+  },
+  {
+   "venue": "パシフィコ横浜",
    "title": "第7回ナイモルビギナーズカップ inみなとみらい",
    "start": "2027-01-16",
    "end": "2027-01-16",
@@ -1846,6 +1829,24 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270211_1112",
    "category": "一般",
    "wd": "木"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "第42回日本栄養治療学会学術集会 / The 42nd Annual Meeting of the Japanese Society for Parenteral and Enteral Nutrition Therapy",
+   "start": "2027-02-12",
+   "end": "2027-02-13",
+   "url": "https://www.congre.co.jp/jspen2027/index.html",
+   "category": "学会・会議",
+   "wd": "金"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "ASKA CONCERT TOUR 2026-2027 “Lock-on”",
+   "start": "2027-02-12",
+   "end": "2027-02-13",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270212_0316",
+   "category": "一般",
+   "wd": "金"
   }
  ]
 }
