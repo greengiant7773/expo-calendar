@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-12 19:52",
+ "updated": "2026-12-13 17:58",
  "status": [
   {
    "venue": "東京ビッグサイト",
-   "count": 34,
+   "count": 32,
    "error": null
   },
   {
    "venue": "幕張メッセ",
-   "count": 45,
+   "count": 47,
    "error": null
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 36,
+   "count": 37,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 62,
+   "count": 60,
    "error": null
   },
   {
@@ -56,15 +56,6 @@
    "wd": "金"
   },
   {
-   "venue": "パシフィコ横浜",
-   "title": "Design Zoo",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://www.instagram.com/designzoo.official?xtok=YWc3MDV6a215Yjdu&utm_source=qr",
-   "category": "イベント・コンサート",
-   "wd": "土"
-  },
-  {
    "venue": "幕張メッセ",
    "title": "マクハリハンドメイドフェスタ2026 supported by 千葉デザイナー学院",
    "start": "2026-12-12",
@@ -80,49 +71,6 @@
    "end": "2026-12-13",
    "url": "https://www.m-messe.co.jp/event/detail/8922",
    "category": "その他",
-   "wd": "土"
-  },
-  {
-   "venue": "幕張メッセ",
-   "title": "第36回日本リウマチ学会関東支部学術集会",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://www.m-messe.co.jp/event/detail/8945",
-   "category": "学会・会議",
-   "wd": "土"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "インターンシップ＆キャリア発見EXPO 南 一般 マイナビイベント首都圏運営事務",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "土"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "体験型！インターンシップ＆キャリアフェスタ 南 一般 マイナビイベント首都圏運営事務",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "土"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "Mai Kuraki Live Project 2026 ハレルヤ〜Circle of JOY!!〜",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261212_0416",
-   "category": "一般",
-   "wd": "土"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "大江戸骨董市",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261212_1002",
-   "category": "一般",
    "wd": "土"
   },
   {
@@ -1847,6 +1795,51 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270212_0316",
    "category": "一般",
    "wd": "金"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "劇場版『チェンソーマン レゼ篇』-CINEMA LIVE 2027-",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "url": "https://chainsawmancinemalive.com/",
+   "category": "イベント・コンサート",
+   "wd": "土"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "夢ワカメ・ワークショップ",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "url": "https://umibeken.jp/2026/09/15/2026%E5%B9%B4%E5%BA%A6%E5%A4%A2%E3%83%AF%E3%82%AB%E3%83%A1%E3%83%BB%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%8F%82%E5%8A%A0%E8%80%85%E5%8B%9F%E9%9B%86/",
+   "category": "イベント・コンサート",
+   "wd": "土"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "COCOL振袖展示会",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "url": "https://www.m-messe.co.jp/event/detail/9006",
+   "category": "展示会・見本市",
+   "wd": "土"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "ワンダーフェスティバル2027[冬]",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "url": "https://www.m-messe.co.jp/event/detail/8991",
+   "category": "イベント",
+   "wd": "土"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "第3回日本生活期リハビリテーション医学会学術集会",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "url": "https://www.m-messe.co.jp/event/detail/9013",
+   "category": "学会・会議",
+   "wd": "土"
   }
  ]
 }
