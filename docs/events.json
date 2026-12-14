@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 17:58",
+ "updated": "2026-12-14 18:18",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -8,7 +8,7 @@
   },
   {
    "venue": "幕張メッセ",
-   "count": 47,
+   "count": 42,
    "error": null
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 60,
+   "count": 61,
    "error": null
   },
   {
@@ -45,69 +45,6 @@
    "url": "https://scholarscup.org/calendar/5916-tokyo-yokohama-mini-global-round/",
    "category": "大会・式典・その他",
    "wd": "木"
-  },
-  {
-   "venue": "幕張メッセ",
-   "title": "東京コミコン2026",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "url": "https://www.m-messe.co.jp/event/detail/8923",
-   "category": "イベント",
-   "wd": "金"
-  },
-  {
-   "venue": "幕張メッセ",
-   "title": "マクハリハンドメイドフェスタ2026 supported by 千葉デザイナー学院",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "url": "https://www.m-messe.co.jp/event/detail/8911",
-   "category": "イベント",
-   "wd": "土"
-  },
-  {
-   "venue": "幕張メッセ",
-   "title": "令和8年度計装士技術審査実地試験",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "url": "https://www.m-messe.co.jp/event/detail/8922",
-   "category": "その他",
-   "wd": "土"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "第13回東日本大震災・復興まつり2026",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "url": "https://kanagawa.seikatsuclub.coop/activity/fukkou2026.html",
-   "category": "イベント・コンサート",
-   "wd": "日"
-  },
-  {
-   "venue": "幕張メッセ",
-   "title": "#コンパスフェス 10th ANNIVERSARY",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "url": "https://www.m-messe.co.jp/event/detail/8959",
-   "category": "イベント",
-   "wd": "日"
-  },
-  {
-   "venue": "幕張メッセ",
-   "title": "キャリタス就活フォーラム インターンシップ・キャリア 千葉会場",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "url": "https://www.m-messe.co.jp/event/detail/8968",
-   "category": "その他",
-   "wd": "日"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "ONE N' ONLY Merry XmaSWAG 2026 〜メガホリ〜",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261213_0914",
-   "category": "一般",
-   "wd": "日"
   },
   {
    "venue": "東京国際フォーラム",
@@ -457,6 +394,15 @@
    "end": "2026-12-20",
    "url": "https://www.murauchi.net/sale/pacifico_yokohama_dcb.html",
    "category": "物販・展示即売会",
+   "wd": "土"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "横浜サンタプロジェクト2026",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "url": "https://santa.yokohama/",
+   "category": "イベント・コンサート",
    "wd": "土"
   },
   {
@@ -1609,7 +1555,7 @@
   },
   {
    "venue": "浜松商工会議所",
-   "title": "賃金改定に役立つ最新データが分かる！静岡県中小企業の賃金実態解説セミナー",
+   "title": "賃金改定に役立つ最新データが分かる！静岡県中小企業の賃金実態解説セミナー＜好評につき定員を拡大！＞",
    "start": "2027-02-04",
    "end": "2027-02-04",
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2255",
@@ -1840,6 +1786,24 @@
    "url": "https://www.m-messe.co.jp/event/detail/9013",
    "category": "学会・会議",
    "wd": "土"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "家⼊レオ 15th Anniversary Live",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270214_0911",
+   "category": "一般",
+   "wd": "日"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "第15回産業メンタルヘルス講演会",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270214_1120",
+   "category": "一般&関係者",
+   "wd": "日"
   }
  ]
 }
