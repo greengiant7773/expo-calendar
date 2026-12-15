@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 18:18",
+ "updated": "2026-12-16 00:13",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -8,7 +8,7 @@
   },
   {
    "venue": "幕張メッセ",
-   "count": 42,
+   "count": 44,
    "error": null
   },
   {
@@ -1187,12 +1187,30 @@
   },
   {
    "venue": "幕張メッセ",
+   "title": "ONE PIECEカードゲーム チャンピオンシップ26-27 Season 2 エリア決勝大会 マッチングバトル",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.m-messe.co.jp/event/detail/9015",
+   "category": "イベント",
+   "wd": "土"
+  },
+  {
+   "venue": "幕張メッセ",
    "title": "ブルアカふぇす!～ろっく・うぃず・みー♪～",
    "start": "2027-01-23",
    "end": "2027-01-24",
    "url": "https://www.m-messe.co.jp/event/detail/8957",
    "category": "イベント",
    "wd": "土"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "ONE PIECEカードゲーム エクストラチャンピオンシップ26-27​ Season 2 予選大会 マッチングバトル",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.m-messe.co.jp/event/detail/9016",
+   "category": "イベント",
+   "wd": "日"
   },
   {
    "venue": "東京国際フォーラム",
