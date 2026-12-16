@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 00:13",
+ "updated": "2026-12-16 18:24",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -13,12 +13,12 @@
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 37,
+   "count": 36,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 61,
+   "count": 59,
    "error": null
   },
   {
@@ -36,33 +36,6 @@
    "url": "https://www.m-messe.co.jp/event/detail/8956",
    "category": "イベント",
    "wd": "金"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "The World Scholar's Cup 2026 Tokyo-Yokohama Mini Global Round",
-   "start": "2026-12-10",
-   "end": "2026-12-15",
-   "url": "https://scholarscup.org/calendar/5916-tokyo-yokohama-mini-global-round/",
-   "category": "大会・式典・その他",
-   "wd": "木"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "FORUM8 presents YUMI MATSUTOYA THE WORMHOLE TOUR 2025-26",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261214_0728",
-   "category": "一般",
-   "wd": "月"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "Weather & Climate Forecast Conference December 2026",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261215_1002",
-   "category": "一般&関係者",
-   "wd": "火"
   },
   {
    "venue": "パシフィコ横浜",
