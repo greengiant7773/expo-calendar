@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17 10:41",
+ "updated": "2026-12-18 09:07",
  "status": [
   {
    "venue": "東京ビッグサイト",
-   "count": 46,
+   "count": 38,
    "error": null
   },
   {
@@ -72,14 +72,6 @@
   },
   {
    "venue": "東京ビッグサイト",
-   "title": "( Eight EXPO 2026 冬 東7・8 商談 Eight EXPO事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
    "title": "( InterAqua（第18回水ソシューション総合展） 西 、南 商談 InterAqua事務局",
    "start": "2026-12-16",
    "end": "2026-12-18",
@@ -112,14 +104,6 @@
   },
   {
    "venue": "東京ビッグサイト",
-   "title": "( Startup JAPAN EXPO 2026【冬】 有明GYM- 商談 Sansan株式会社 Eightイベント",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
    "title": "( TCT Japan -3Dプリンティング & AM技術の総合展- 西 、南 商談 TCT Japan事務局",
    "start": "2026-12-16",
    "end": "2026-12-18",
@@ -139,54 +123,6 @@
    "title": "( nano tech 第26回国際ナノテクノロジー総合展・技術会議 西 、南 商談 nano tech実行委員会事務局",
    "start": "2026-12-16",
    "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 【AI-PAX 2026 冬】第4回 AIの実践的な活用展 東7・8 商談 Eight EXPO事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 【AI-SEL 2026 冬】第1回 物流AX 導入・推進展 東7・8 商談 Eight EXPO事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 【AI-SEM 2026 冬】第1回 製造AX 導入・推進展 東7・8 商談 Eight EXPO事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 【MSX 2026 冬】第7回 マーケソリューション 比較・導入展 東7・8 商談 Eight EXPO事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 【PHAISE 2026 冬】第1回 フィジカルAI 実装戦略展 東7・8 商談 Eight EXPO事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 【SDX 2026 冬】第7回 営業DX 比較・導入展 東7・8 商談 Eight EXPO事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
    "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
    "wd": "水"
   },
@@ -290,29 +226,11 @@
   },
   {
    "venue": "東京国際フォーラム",
-   "title": "PARK YUCHUN CONCERT 2026",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261217_0519",
-   "category": "一般",
-   "wd": "木"
-  },
-  {
-   "venue": "東京国際フォーラム",
    "title": "第47回日本小児腎不全学会学術集会",
    "start": "2026-12-17",
    "end": "2026-12-18",
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261217Fr-H202612029",
    "category": "一般&関係者",
-   "wd": "木"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "～知って活用！1人あたり25,000円の補助！～賢く活用する人間ドックのすすめ",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2251",
-   "category": "セミナー",
    "wd": "木"
   },
   {
@@ -1925,6 +1843,24 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2264",
    "category": "講演会・セミナー",
    "wd": "水"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "NEXT BUSINESS EXPO 2027",
+   "start": "2027-02-18",
+   "end": "2027-02-19",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270218Fr-H202702115",
+   "category": "一般",
+   "wd": "木"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "原材料高に負けない！改善活動で利益を生み出すVE基礎講座",
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2256",
+   "category": "セミナー",
+   "wd": "木"
   }
  ]
 }
