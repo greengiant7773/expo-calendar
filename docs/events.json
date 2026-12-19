@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18 09:07",
+ "updated": "2026-12-19 09:03",
  "status": [
   {
    "venue": "東京ビッグサイト",
-   "count": 38,
+   "count": 18,
    "error": null
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 58,
+   "count": 57,
    "error": null
   },
   {
@@ -47,166 +47,6 @@
    "wd": "水"
   },
   {
-   "venue": "東京ビッグサイト",
-   "title": "( 3DECOtech 西4 商談 3DECOtech事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( CONVERTECH 西2・4 商談 CONVERTECH事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( ENEX2027 第51回地球環境とエネルギーの調和展 西 、南 商談 ENEX展示会事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( InterAqua（第18回水ソシューション総合展） 西 、南 商談 InterAqua事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( MEMSセンシング＆ネットワークシステム展 西 、南 商談 MEMSセンシング＆ネットワーク",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( Offshore Tech Japan 海洋産業技術展 西 、南 商談 Offshore Tech Japan展示会事",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( SURTECH 表面技術要素展 西 、南 商談 SURTECH実行委員会事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( TCT Japan -3Dプリンティング & AM技術の総合展- 西 、南 商談 TCT Japan事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( WELL-BEING TECHNOLOGY 南1・2 商談 WELL-BEING TECHNOLOGY",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( nano tech 第26回国際ナノテクノロジー総合展・技術会議 西 、南 商談 nano tech実行委員会事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( グリーンマテリアル 西3 商談 グリーンマテリアル事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( ケアフード展（CareTEX東京'26内） 東 商談 東京ケアウィーク 事務局（ブティッ",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 新機能性材料展 西3・4 商談 新機能性材料展事務局",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 東京ケアウィーク’26 東 商談 東京ケアウィーク 事務局（ブティッ",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 第10回Careテクノロジー東京’26（東京ケアウィーク’26内） 東 商談 東京ケアウィーク 事務局（ブティッ",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 第10回ヘルスケアJAPAN東京'26（東京ケアウィーク’26内） 東 商談 東京ケアウィーク 事務局（ブティッ",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 第13回CareTEX東京'26【冬】（東京ケアウィーク’26内） 東 商談 東京ケアウィーク 事務局（ブティッ",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 第21回再生可能エネルギー世界展示会＆フォーラム 西 、南 商談 再生可能エネルギー世界展示",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 第8回からだケアEXPO東京'26（東京ケアウィーク’26内） 東 商談 東京ケアウィーク 事務局（ブティッ",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
-   "venue": "東京ビッグサイト",
-   "title": "( 障害福祉サービス展（CareTEX東京'26内） 東 商談 東京ケアウィーク 事務局（ブティッ",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
-   "wd": "水"
-  },
-  {
    "venue": "東京国際フォーラム",
    "title": "STOMP ストンプ",
    "start": "2026-12-16",
@@ -226,29 +66,11 @@
   },
   {
    "venue": "東京国際フォーラム",
-   "title": "第47回日本小児腎不全学会学術集会",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261217Fr-H202612029",
-   "category": "一般&関係者",
-   "wd": "木"
-  },
-  {
-   "venue": "東京国際フォーラム",
    "title": "ふるさと映画祭2026",
    "start": "2026-12-18",
    "end": "2026-12-20",
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261218_0917",
    "category": "一般&関係者",
-   "wd": "金"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "劇場公開50周年記念！ ロッキー シネマコンサート",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261218_1127",
-   "category": "一般",
    "wd": "金"
   },
   {
@@ -1704,6 +1526,15 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270214_1120",
    "category": "一般&関係者",
    "wd": "日"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "『あくたーず☆りーぐ 歌合戦 2027 with なんでもエンタメ研究所』 〜生バンドで俳優がのど自慢しちゃうぞSP〜",
+   "start": "2027-02-15",
+   "end": "2027-02-15",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270215_1201",
+   "category": "一般",
+   "wd": "月"
   },
   {
    "venue": "東京ビッグサイト",
