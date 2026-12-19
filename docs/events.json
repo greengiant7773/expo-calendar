@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 09:03",
+ "updated": "2026-12-20 08:41",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -23,7 +23,7 @@
   },
   {
    "venue": "浜松商工会議所",
-   "count": 32,
+   "count": 30,
    "error": null
   }
  ],
@@ -125,24 +125,6 @@
    "end": "2026-12-19",
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261219_1127",
    "category": "一般",
-   "wd": "土"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "【満員御礼】2026年度感謝の集い 講演会 勝つから勝ち続けるへ～日本一5度に学ぶ常勝チームの組織経営とリーダーシップ～",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2215",
-   "category": "講演会",
-   "wd": "土"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "令和8年度「未来の科学技術者フェスティバル」出展企業募集",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2205",
-   "category": "その他・交流会",
    "wd": "土"
   },
   {
