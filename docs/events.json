@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:06",
+ "updated": "2026-12-22 11:31",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -8,7 +8,7 @@
   },
   {
    "venue": "幕張メッセ",
-   "count": 45,
+   "count": 48,
    "error": null
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 53,
+   "count": 54,
    "error": null
   },
   {
@@ -45,15 +45,6 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261216_0916",
    "category": "一般",
    "wd": "水"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "全5回シリーズ 2026年度 はままつメディカル塾（医療機器・薬機法関連セミナー）",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2210",
-   "category": "セミナー",
-   "wd": "月"
   },
   {
    "venue": "東京ビッグサイト",
@@ -619,6 +610,24 @@
    "url": "https://www.m-messe.co.jp/event/detail/8941",
    "category": "イベント",
    "wd": "火"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "Chiba Innovation Hub(千葉県スタートアップ総合支援拠点事業)CHIBA REVERSE PITCH 2027",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.m-messe.co.jp/event/detail/9019",
+   "category": "イベント",
+   "wd": "水"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "ちば起業家大交流会",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.m-messe.co.jp/event/detail/9020",
+   "category": "イベント",
+   "wd": "水"
   },
   {
    "venue": "幕張メッセ",
@@ -1385,6 +1394,15 @@
    "wd": "日"
   },
   {
+   "venue": "幕張メッセ",
+   "title": "日向坂46 19th Single ひなた坂46 LIVE",
+   "start": "2027-02-15",
+   "end": "2027-02-16",
+   "url": "https://www.m-messe.co.jp/event/detail/9018",
+   "category": "音楽イベント",
+   "wd": "月"
+  },
+  {
    "venue": "東京国際フォーラム",
    "title": "『あくたーず☆りーぐ 歌合戦 2027 with なんでもエンタメ研究所』 〜生バンドで俳優がのど自慢しちゃうぞSP〜",
    "start": "2027-02-15",
@@ -1654,6 +1672,24 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2260",
    "category": "その他",
    "wd": "日"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "吉井和哉 TOUR 2027 イ･キ･モ･ノ･エ･ネ･ジ･ー",
+   "start": "2027-02-22",
+   "end": "2027-02-22",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270222_0717",
+   "category": "一般",
+   "wd": "月"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "部会合同講演会 ・懇親会「最近の金融経済の動向」",
+   "start": "2027-02-22",
+   "end": "2027-02-22",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2261",
+   "category": "講演会・交流会",
+   "wd": "月"
   }
  ]
 }
