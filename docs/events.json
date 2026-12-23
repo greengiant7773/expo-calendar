@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 11:31",
+ "updated": "2026-12-23 09:57",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -8,17 +8,17 @@
   },
   {
    "venue": "幕張メッセ",
-   "count": 48,
+   "count": 49,
    "error": null
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 32,
+   "count": 33,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 54,
+   "count": 55,
    "error": null
   },
   {
@@ -819,6 +819,15 @@
    "wd": "火"
   },
   {
+   "venue": "パシフィコ横浜",
+   "title": "SCビジネスフェア2027 / SC BUSINESS FAIR2027",
+   "start": "2027-01-27",
+   "end": "2027-01-29",
+   "url": "https://www.scbizfair.com",
+   "category": "展示会・見本市",
+   "wd": "水"
+  },
+  {
    "venue": "幕張メッセ",
    "title": "クリエイターEXPO X 2027",
    "start": "2027-01-27",
@@ -1596,6 +1605,15 @@
    "wd": "土"
   },
   {
+   "venue": "幕張メッセ",
+   "title": "令和8年度 第2回千葉県バス会社合同就職説明会&運転体験会",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "url": "https://www.m-messe.co.jp/event/detail/8974",
+   "category": "イベント",
+   "wd": "土"
+  },
+  {
    "venue": "東京ビッグサイト",
    "title": "キャリタス就活フォーラム 東1・2 一般 キャリタス就活フォーラム事務局",
    "start": "2027-02-20",
@@ -1690,6 +1708,15 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2261",
    "category": "講演会・交流会",
    "wd": "月"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "DRUM TAO「THE HUMAN」",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270223_1006",
+   "category": "一般",
+   "wd": "火"
   }
  ]
 }
