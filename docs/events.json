@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 10:04",
+ "updated": "2026-12-25 10:01",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -13,12 +13,12 @@
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 33,
+   "count": 34,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 57,
+   "count": 58,
    "error": null
   },
   {
@@ -54,15 +54,6 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261223_1023",
    "category": "一般&関係者",
    "wd": "水"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "FTISLAND Special Christmas Mini Concert 2026 – A WINTER’S NIGHT with TEAM FTISLAND –",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "url": "https://www.ftisland-official.jp/",
-   "category": "イベント・コンサート",
-   "wd": "木"
   },
   {
    "venue": "東京国際フォーラム",
@@ -377,6 +368,15 @@
    "end": "2027-01-10",
    "url": "https://www.m-messe.co.jp/event/detail/9009",
    "category": "イベント",
+   "wd": "日"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "ベストフリーマーケット",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270110_1225",
+   "category": "一般",
    "wd": "日"
   },
   {
@@ -1269,6 +1269,15 @@
    "wd": "水"
   },
   {
+   "venue": "パシフィコ横浜",
+   "title": "tripleS〈LOVE&POP〉 COMPLETE STAGE in JAPAN ～交差～",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.triples-official.jp/",
+   "category": "イベント・コンサート",
+   "wd": "木"
+  },
+  {
    "venue": "幕張メッセ",
    "title": "ちば企業発見フェア2027",
    "start": "2027-02-11",
@@ -1888,6 +1897,15 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270224Fr-H202703081",
    "category": "一般&関係者",
    "wd": "水"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "CP+（シーピープラス）2027",
+   "start": "2027-02-25",
+   "end": "2027-02-28",
+   "url": "https://www.cpplus.jp/",
+   "category": "展示会・見本市",
+   "wd": "木"
   }
  ]
 }
