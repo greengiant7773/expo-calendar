@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25 10:01",
+ "updated": "2026-12-26 09:49",
  "status": [
   {
    "venue": "東京ビッグサイト",
-   "count": 39,
+   "count": 41,
    "error": null
   },
   {
@@ -13,17 +13,17 @@
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 34,
+   "count": 36,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 58,
+   "count": 60,
    "error": null
   },
   {
    "venue": "浜松商工会議所",
-   "count": 33,
+   "count": 34,
    "error": null
   }
  ],
@@ -54,15 +54,6 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261223_1023",
    "category": "一般&関係者",
    "wd": "水"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "ディズニー・オン・クラシック～まほうの夜の音楽会2026",
-   "start": "2026-12-24",
-   "end": "2026-12-25",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261224Fr-H202612017",
-   "category": "一般",
-   "wd": "木"
   },
   {
    "venue": "パシフィコ横浜",
@@ -1906,6 +1897,76 @@
    "url": "https://www.cpplus.jp/",
    "category": "展示会・見本市",
    "wd": "木"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "2027 写真・映像用品 アウトレットセールin横濱",
+   "start": "2027-02-26",
+   "end": "2027-02-27",
+   "url": "https://www.jpiaa.jp/",
+   "category": "物販・展示即売会",
+   "wd": "金"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "高見沢俊彦の美味しい音楽美しいメシ Takamiyとゆかいな仲間たち メシフィコ横浜2027",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "url": "https://www.bs-asahi.co.jp/event/20260226/",
+   "category": "イベント・コンサート",
+   "wd": "金"
+  },
+  {
+   "venue": "東京ビッグサイト",
+   "title": "株フェス 第1回 IR・株式投資フェス [東京] 南3 一般 株フェス 展示会事務局",
+   "start": "2027-02-26",
+   "end": "2027-02-27",
+   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
+   "wd": "金"
+  },
+  {
+   "venue": "東京ビッグサイト",
+   "title": "第10回 資産運用EXPO【春】 南1・2 一般 資産運用EXPO 展示会事務局",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
+   "wd": "金"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "TITANIC LIVE IN CONCERT｜タイタニック シネマ・コンサート",
+   "start": "2027-02-26",
+   "end": "2027-02-27",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270226_1216",
+   "category": "一般",
+   "wd": "金"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "フィジカルインターネットシンポジウム2027",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270226_1104",
+   "category": "一般&関係者",
+   "wd": "金"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "薩めぐみ伝記音楽舞台『Silicone Lady ― シリコン・レディ ―』",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270226_1126",
+   "category": "一般",
+   "wd": "金"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "【食品部会】ジャカルタ・バンコク海外視察会",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2276",
+   "category": "視察会",
+   "wd": "金"
   }
  ]
 }
