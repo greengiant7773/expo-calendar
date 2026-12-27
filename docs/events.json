@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-26 09:49",
+ "updated": "2026-12-27 09:18",
  "status": [
   {
    "venue": "東京ビッグサイト",
-   "count": 41,
+   "count": 42,
    "error": null
   },
   {
    "venue": "幕張メッセ",
-   "count": 50,
+   "count": 52,
    "error": null
   },
   {
@@ -18,12 +18,12 @@
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 60,
+   "count": 58,
    "error": null
   },
   {
    "venue": "浜松商工会議所",
-   "count": 34,
+   "count": 35,
    "error": null
   }
  ],
@@ -36,15 +36,6 @@
    "url": "https://www.m-messe.co.jp/event/detail/8956",
    "category": "イベント",
    "wd": "金"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "STOMP ストンプ",
-   "start": "2026-12-16",
-   "end": "2026-12-26",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261216_0916",
-   "category": "一般",
-   "wd": "水"
   },
   {
    "venue": "東京国際フォーラム",
@@ -92,30 +83,12 @@
    "wd": "土"
   },
   {
-   "venue": "パシフィコ横浜",
-   "title": "第7回ナイモルカップ in みなとみらい",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://naimolcup7.peatix.com/view",
-   "category": "イベント・コンサート",
-   "wd": "土"
-  },
-  {
    "venue": "幕張メッセ",
    "title": "COUNTDOWN JAPAN 26/27 supported by au",
    "start": "2026-12-26",
    "end": "2026-12-31",
    "url": "https://www.m-messe.co.jp/event/detail/8946",
    "category": "音楽イベント",
-   "wd": "土"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "ゴスペラーズ坂ツアー2026 “UNIVER5OUL”",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261226_0402",
-   "category": "一般",
    "wd": "土"
   },
   {
@@ -1967,6 +1940,50 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2276",
    "category": "視察会",
    "wd": "金"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "田村ゆかり バースデー♡イベント2027",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.tamurayukari.com/",
+   "category": "イベント・コンサート",
+   "wd": "土"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "TVアニメ完結記念『BLEACH FES.』",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "url": "https://www.m-messe.co.jp/event/detail/8952",
+   "category": "イベント",
+   "wd": "土"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "学びリンク 通信制高校・サポート校合同相談会",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.m-messe.co.jp/event/detail/9021",
+   "category": "イベント",
+   "wd": "土"
+  },
+  {
+   "venue": "東京ビッグサイト",
+   "title": "就活直前EXPO 西 一般 マイナビイベント首都圏運営事務",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
+   "wd": "土"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "【共済制度感謝祭】第2弾 ホテルコンコルド浜松 レストランシャンゼリゼにてランチバイキング！",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2260",
+   "category": "その他",
+   "wd": "土"
   }
  ]
 }
