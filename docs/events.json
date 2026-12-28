@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 09:18",
+ "updated": "2026-12-28 09:30",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -13,7 +13,7 @@
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 36,
+   "count": 34,
    "error": null
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "venue": "浜松商工会議所",
-   "count": 35,
+   "count": 38,
    "error": null
   }
  ],
@@ -47,42 +47,6 @@
    "wd": "水"
   },
   {
-   "venue": "パシフィコ横浜",
-   "title": "With the fans 2026 ~僕らのエスケープ~",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "url": "https://spn.ken-on.com/page/withthefans2026",
-   "category": "イベント・コンサート",
-   "wd": "土"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "iKON FOUREVER TOUR IN JAPAN [ENCORE]",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "url": "https://ikonic.jp/",
-   "category": "イベント・コンサート",
-   "wd": "土"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "リアル脱出ゲーム『終わらないクリスマスからの脱出』",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "url": "https://realdgame.jp/s/christmas2026/",
-   "category": "イベント・コンサート",
-   "wd": "土"
-  },
-  {
-   "venue": "パシフィコ横浜",
-   "title": "水沢林太郎・野村康太・谷原七音 「With the fans 2026 ～僕らのエスケープ～」",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "url": "https://spn.ken-on.com/page/withthefans2026",
-   "category": "イベント・コンサート",
-   "wd": "土"
-  },
-  {
    "venue": "幕張メッセ",
    "title": "COUNTDOWN JAPAN 26/27 supported by au",
    "start": "2026-12-26",
@@ -90,24 +54,6 @@
    "url": "https://www.m-messe.co.jp/event/detail/8946",
    "category": "音楽イベント",
    "wd": "土"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "大神 20周年記念コンサート ～大神 音絵巻～",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261227_0424",
-   "category": "一般",
-   "wd": "日"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "林ゆうき〜劇伴食堂 肆",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261227_0521",
-   "category": "一般",
-   "wd": "日"
   },
   {
    "venue": "東京国際フォーラム",
@@ -341,15 +287,6 @@
    "end": "2027-01-10",
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270110_1225",
    "category": "一般",
-   "wd": "日"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "【通年受付中】優良従業員表彰ご案内＆推薦お申込みページ(現在1月10日交付分受付中 ※12月25日申込締切)",
-   "start": "2027-01-10",
-   "end": "2027-01-10",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/1856",
-   "category": "その他",
    "wd": "日"
   },
   {
@@ -1225,6 +1162,15 @@
   },
   {
    "venue": "浜松商工会議所",
+   "title": "【通年受付中】優良従業員表彰ご案内＆推薦お申込みページ(現在2月10日交付分受付中 ※1月25日申込締切)",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/1856",
+   "category": "その他",
+   "wd": "水"
+  },
+  {
+   "venue": "浜松商工会議所",
    "title": "ホームページ作成「ウェブサポ」セミナー～AI時代に差をつけるホームページをプロと作りませんか?～",
    "start": "2027-02-10",
    "end": "2027-02-10",
@@ -1984,6 +1930,69 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2260",
    "category": "その他",
    "wd": "土"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "シティポップ・スタジオLIVE Vol.4",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://citypopstudiolive.com/",
+   "category": "イベント・コンサート",
+   "wd": "日"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "ノーベル・プライズ・ダイアログ東京2027 / Nobel Prize Dialogue Tokyo 2027",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.nobelprize.org/city-of-future/event-info-jp",
+   "category": "学会・会議",
+   "wd": "日"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "エバリーコンサート2027 in東京",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270228Fr-H202702024",
+   "category": "一般&関係者",
+   "wd": "日"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "福祉の仕事就職フォーラム",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270228_1116",
+   "category": "一般",
+   "wd": "日"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "【共済制度感謝祭】第2弾 ホテルコンコルド浜松 レストランシャンゼリゼにてランチバイキング！",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2260",
+   "category": "その他",
+   "wd": "日"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "【受付中】ワガシャ de DOMO お見積り・ご相談申込ページ",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2043",
+   "category": "その他",
+   "wd": "日"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "浜松商工会議所会員限定特典「Timee（タイミー）」説明お申込みページ",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/1891",
+   "category": "その他",
+   "wd": "日"
   }
  ]
 }
