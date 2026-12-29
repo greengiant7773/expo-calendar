@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 09:30",
+ "updated": "2026-12-29 12:25",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -18,7 +18,7 @@
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 58,
+   "count": 59,
    "error": null
   },
   {
@@ -952,6 +952,15 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270130_1020",
    "category": "一般",
    "wd": "土"
+  },
+  {
+   "venue": "東京国際フォーラム",
+   "title": "CareerDesignForum",
+   "start": "2027-01-31",
+   "end": "2027-02-01",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270131_1126",
+   "category": "一般&関係者",
+   "wd": "日"
   },
   {
    "venue": "東京国際フォーラム",
