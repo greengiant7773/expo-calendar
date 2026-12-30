@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29 12:25",
+ "updated": "2026-12-30 10:45",
  "status": [
   {
    "venue": "東京ビッグサイト",
-   "count": 42,
+   "count": 43,
    "error": null
   },
   {
@@ -13,17 +13,17 @@
   },
   {
    "venue": "パシフィコ横浜",
-   "count": 34,
+   "count": 35,
    "error": null
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 59,
+   "count": 57,
    "error": null
   },
   {
    "venue": "浜松商工会議所",
-   "count": 38,
+   "count": 39,
    "error": null
   }
  ],
@@ -54,24 +54,6 @@
    "url": "https://www.m-messe.co.jp/event/detail/8946",
    "category": "音楽イベント",
    "wd": "土"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "DIGIMON CONCERT ～2026 Anniversary & BEATBREAK～",
-   "start": "2026-12-28",
-   "end": "2026-12-29",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261228_1109",
-   "category": "一般",
-   "wd": "月"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "葉加瀬太郎 コンサートツアー 2026 〜30th Anniversary〜 THIS IS THIRTY",
-   "start": "2026-12-28",
-   "end": "2026-12-29",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261228_0526",
-   "category": "一般",
-   "wd": "月"
   },
   {
    "venue": "東京国際フォーラム",
@@ -2002,6 +1984,32 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/1891",
    "category": "その他",
    "wd": "日"
+  },
+  {
+   "venue": "パシフィコ横浜",
+   "title": "聖マリアンナ医科大学 一般選抜（後期）2027",
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "url": "https://www.pacifico.co.jp/eventInfo",
+   "category": "大会・式典・その他",
+   "wd": "火"
+  },
+  {
+   "venue": "東京ビッグサイト",
+   "title": "日経メッセ2027 街づくり・店づくり総合展 東 、西 商談 日本経済新聞社イベント・企画",
+   "start": "2027-03-02",
+   "end": "2027-03-05",
+   "url": "https://www.bigsight.jp/visitor/event/p5udma00000003pg-att/p5udma00000003pq.pdf",
+   "wd": "火"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "【食品部会】ジャカルタ・バンコク海外視察会",
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2276",
+   "category": "視察会",
+   "wd": "火"
   }
  ]
 }
