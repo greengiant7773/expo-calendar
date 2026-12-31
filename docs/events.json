@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 10:45",
+ "updated": "2026-12-31 10:28",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -18,12 +18,12 @@
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 57,
+   "count": 55,
    "error": null
   },
   {
    "venue": "浜松商工会議所",
-   "count": 39,
+   "count": 41,
    "error": null
   }
  ],
@@ -36,15 +36,6 @@
    "url": "https://www.m-messe.co.jp/event/detail/8956",
    "category": "イベント",
    "wd": "金"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "明治ミルクチョコレート100周年展",
-   "start": "2026-12-23",
-   "end": "2026-12-30",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261223_1023",
-   "category": "一般&関係者",
-   "wd": "水"
   },
   {
    "venue": "幕張メッセ",
@@ -63,15 +54,6 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261229_1221",
    "category": "一般",
    "wd": "火"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "「ドラゴンクエスト」ウインドオーケストラコンサート",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261230_0714",
-   "category": "一般",
-   "wd": "水"
   },
   {
    "venue": "東京国際フォーラム",
@@ -2010,6 +1992,24 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2276",
    "category": "視察会",
    "wd": "火"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "【2026年度ビジネススクール】年間講座一覧はこちら",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2104",
+   "category": "講演会・セミナー",
+   "wd": "水"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "【2026年度ビジネススクール】職場環境改善！ハラスメント＆アンガーマネジメント講座",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2265",
+   "category": "講演会・セミナー",
+   "wd": "水"
   }
  ]
 }
