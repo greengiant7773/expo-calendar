@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 10:28",
+ "updated": "2027-01-01 10:46",
  "status": [
   {
    "venue": "東京ビッグサイト",
@@ -8,7 +8,7 @@
   },
   {
    "venue": "幕張メッセ",
-   "count": 52,
+   "count": 54,
    "error": null
   },
   {
@@ -18,12 +18,12 @@
   },
   {
    "venue": "東京国際フォーラム",
-   "count": 55,
+   "count": 54,
    "error": null
   },
   {
    "venue": "浜松商工会議所",
-   "count": 41,
+   "count": 40,
    "error": null
   }
  ],
@@ -36,51 +36,6 @@
    "url": "https://www.m-messe.co.jp/event/detail/8956",
    "category": "イベント",
    "wd": "金"
-  },
-  {
-   "venue": "幕張メッセ",
-   "title": "COUNTDOWN JAPAN 26/27 supported by au",
-   "start": "2026-12-26",
-   "end": "2026-12-31",
-   "url": "https://www.m-messe.co.jp/event/detail/8946",
-   "category": "音楽イベント",
-   "wd": "土"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD グッズ販売会場",
-   "start": "2026-12-29",
-   "end": "2026-12-31",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261229_1221",
-   "category": "一般",
-   "wd": "火"
-  },
-  {
-   "venue": "東京国際フォーラム",
-   "title": "カウントダウン ミュージカルコンサート 2026-2027",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261231_0623",
-   "category": "一般",
-   "wd": "木"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "【受付中】ワガシャ de DOMO お見積り・ご相談申込ページ",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/2043",
-   "category": "その他",
-   "wd": "木"
-  },
-  {
-   "venue": "浜松商工会議所",
-   "title": "浜松商工会議所会員限定特典「Timee（タイミー）」説明お申込みページ",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "url": "https://www.hamamatsu-cci.or.jp/events/show/1891",
-   "category": "その他",
-   "wd": "木"
   },
   {
    "venue": "東京国際フォーラム",
@@ -1968,6 +1923,15 @@
    "wd": "日"
   },
   {
+   "venue": "幕張メッセ",
+   "title": "マイナビ 就職EXPO 幕張会場",
+   "start": "2027-03-01",
+   "end": "2027-03-01",
+   "url": "https://www.m-messe.co.jp/event/detail/9008",
+   "category": "イベント",
+   "wd": "月"
+  },
+  {
    "venue": "パシフィコ横浜",
    "title": "聖マリアンナ医科大学 一般選抜（後期）2027",
    "start": "2027-03-02",
@@ -1985,6 +1949,15 @@
    "wd": "火"
   },
   {
+   "venue": "東京国際フォーラム",
+   "title": "日本大学合同企業研究会・就職セミナー",
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270302_1218",
+   "category": "関係者",
+   "wd": "火"
+  },
+  {
    "venue": "浜松商工会議所",
    "title": "【食品部会】ジャカルタ・バンコク海外視察会",
    "start": "2027-03-02",
@@ -1992,6 +1965,15 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2276",
    "category": "視察会",
    "wd": "火"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "八千代松陰高等学校 第47回 卒業証書授与式",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "url": "https://www.m-messe.co.jp/event/detail/8993",
+   "category": "イベント",
+   "wd": "水"
   },
   {
    "venue": "浜松商工会議所",
@@ -2010,6 +1992,24 @@
    "url": "https://www.hamamatsu-cci.or.jp/events/show/2265",
    "category": "講演会・セミナー",
    "wd": "水"
+  },
+  {
+   "venue": "幕張メッセ",
+   "title": "THE ORAL CIGARETTES ALL-STANDING ARENA TOUR 2027 「DOPE PURPLE HOLE」",
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "url": "https://www.m-messe.co.jp/event/detail/8994",
+   "category": "音楽イベント",
+   "wd": "木"
+  },
+  {
+   "venue": "浜松商工会議所",
+   "title": "2026年度 売ります！買います！個別商談会",
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "url": "https://www.hamamatsu-cci.or.jp/events/show/2239",
+   "category": "その他",
+   "wd": "木"
   }
  ]
 }
